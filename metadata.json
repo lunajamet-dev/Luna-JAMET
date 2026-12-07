@@ -1,0 +1,6 @@
+{
+  "name": "Wonny — Luna Jamet",
+  "description": "Wonny, Luna Jamet's multilingual voice assistant (French, English, Spanish) presenting her digital marketing, CRM, and luxury retail background.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
